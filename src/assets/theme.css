@@ -1,0 +1,36 @@
+@import "./base.css";
+
+*{
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: normal;
+  font-family: "Inter";
+}
+
+.theme-blue {
+  --primary: #002772;
+  --background-color: #D6E6FF;
+}
+
+.theme-purple {
+  --primary: #720060;
+  --background-color: #FDE2FF;
+}
+
+.theme-gray {
+  --primary: #3F3F3F;
+  --background-color: #DCDCDC;
+}
+
+.theme-blue,
+.theme-purple,
+.theme-gray {
+  color: var(--primary);
+}
